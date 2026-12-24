@@ -252,7 +252,7 @@ int connection_cb(device_info_t* Device, connection_info_t* conn_info, uint encr
                 IdmMgrDml_GetConfigData_release(pidmDmlInfo);
                 break;
             }
-            // Authenticatin phase
+            // Authentication phase
             pthread_mutex_lock(&remoteDevice->stRemoteDeviceInfo.conn_info.lock);
             CcspTraceInfo(("%s %d - Setting conection info for device status : %d\n", __FUNCTION__, __LINE__,remoteDevice->stRemoteDeviceInfo.Status));
             remoteDevice->stRemoteDeviceInfo.conn_info.conn = conn_info->conn;
